@@ -1,0 +1,6 @@
+{
+  "name": "ERPNext MCP Server Generator & Interactive Sandbox",
+  "description": "Generator kode proyek Model Context Protocol (MCP) Server lengkap untuk ERPNext / Frappe Framework (Python FastMCP & TypeScript SDK) dengan Interactive Sandbox AI dan ekspor ZIP siap pakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
